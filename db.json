@@ -2,10 +2,10 @@
     "users": [
         {
             "id": 1,
-            "name":"Oleksandr",
-            "surname":"Hryshchuk",
-            "photo_url":"",
-            "balance":1200
+            "name": "Oleksandr",
+            "surname": "Hryshchuk",
+            "photo_url": "",
+            "balance": 1200
         },
         {
             "id": 2,
@@ -14,7 +14,7 @@
             "photo_url": "https://www.google.com/imgres?q=cat%20funny&imgurl=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F91I89Qh5JzL.png&imgrefurl=https%3A%2F%2Fwww.amazon.com%2FPOINTUP-Funny-Cat-Videos%2Fdp%2FB00LXSZ6QQ&docid=XL2YkmYVNiKVGM&tbnid=8kLfMQlerMSJ6M&vet=12ahUKEwiv5aD63qOYAxUaTVUIHRayGkwQnPAOegUIrgEQAA..i&w=512&h=512&hcb=2&ved=2ahUKEwiv5aD63qOYAxUaTVUIHRayGkwQnPAOegUIrgEQAA",
             "balance": 1200
         },
-          {
+        {
             "id": 3,
             "name": "Nikita",
             "surname": "Besarab",
@@ -23,6 +23,23 @@
         }
     ],
     "products": [
-        
+        {
+            "id": 2,
+            "name": "",
+            "price": 100,
+            "photo_url": ""
+        },
+        {
+            "id": 2,
+            "name": "",
+            "price": 100,
+            "photo_url": ""
+        },
+        {
+            "id": 3,
+            "name": "",
+            "price": 100,
+            "photo_url": ""
+        }
     ]
 }
