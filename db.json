@@ -2,8 +2,8 @@
     "users": [
         {
             "id": 1,
-            "name":"",
-            "surname":"",
+            "name":"Oleksandr",
+            "surname":"Hryshchuk",
             "photo_url":"",
             "balance":1200
         },
