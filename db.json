@@ -13,6 +13,13 @@
             "surname": "",
             "photo_url": "",
             "balance": 1200
+        },
+          {
+            "id": 3,
+            "name": "",
+            "surname": "",
+            "photo_url": "",
+            "balance": 1200
         }
     ]
 }
