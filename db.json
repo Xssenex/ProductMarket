@@ -1,11 +1,18 @@
 {
     "users": [
         {
-            "id": 2,
+            "id": 1,
             "name":"",
             "surname":"",
             "photo_url":"",
             "balance":1200
+        },
+        {
+            "id": 2,
+            "name": "",
+            "surname": "",
+            "photo_url": "",
+            "balance": 1200
         }
     ]
 }
