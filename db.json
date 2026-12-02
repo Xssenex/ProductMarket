@@ -40,6 +40,12 @@
             "name": "book",
             "price": 230,
             "photo_url": ""
+        },
+        {
+            "id": 4,
+            "name": "",
+            "price": 100,
+            "photo_url": ""
         }
     ]
 }
