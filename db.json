@@ -20,6 +20,13 @@
             "surname": "Besarab",
             "photo_url": "",
             "balance": 1200
+        },
+        {
+            "id": 4,
+            "name": "Sasha",
+            "surname": "NePotyznich",
+            "photo_url": "",
+            "balance": 10000000000
         }
     ],
     "products": [
@@ -43,8 +50,8 @@
         },
         {
             "id": 4,
-            "name": "",
-            "price": 100,
+            "name": "KittyCat",
+            "price": 600,
             "photo_url": ""
         }
     ]
